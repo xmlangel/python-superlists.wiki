@@ -1,4 +1,5 @@
 https://tutorial.djangogirls.org/ko/django_start_project/
+
 [ubuntu + uwsgi django]
 http://brownbears.tistory.com/16
 
