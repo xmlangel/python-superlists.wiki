@@ -3,6 +3,9 @@ https://tutorial.djangogirls.org/ko/django_start_project/
 [ubuntu + uwsgi django]
 http://brownbears.tistory.com/16
 
+[uwsgi설정참고]
+https://medium.com/sunhyoups-story/flask-nginx-%EC%84%A4%EC%B9%98-%EB%B0%A9%EB%B2%95-258b979d2de3
+
 ubuntu 14.04 에서  uwsgi + django
 http://jeongyoungho80.blogspot.kr/2015/06/1404-django-uwsgi-nginx.html
 
