@@ -3,6 +3,9 @@ https://tutorial.djangogirls.org/ko/django_start_project/
 [ubuntu + uwsgi django]
 http://brownbears.tistory.com/16
 
+ubuntu 14.04 에서  uwsgi + django
+http://jeongyoungho80.blogspot.kr/2015/06/1404-django-uwsgi-nginx.html
+
 http://egloos.zum.com/mcchae/v/10625376
 
 [Django 프로젝트와 아파치연동하기]
