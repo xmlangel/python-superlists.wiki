@@ -1,4 +1,4 @@
-1. geckddriver 다운로드
+1. geckodriver 다운로드
  
 ```
 https://github.com/mozilla/geckodriver/releases
